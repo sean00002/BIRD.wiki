@@ -1,3 +1,6 @@
-Welcome to the BIRD wiki!
+# Prerequisite 
+## Stan 
 
-In order to use all notebook, `sd`
+## JAGS
+
+## 
